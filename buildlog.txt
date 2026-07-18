@@ -1,0 +1,13 @@
+
+> party-menu-app@0.0.0 build
+> vite build
+
+vite v8.1.5 building client environment for production...
+[2Ktransforming...✓ 34 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.46 kB │ gzip:  0.30 kB
+dist/assets/index-B543Hcap.css    1.12 kB │ gzip:  0.49 kB
+dist/assets/index-Bq7JRL_7.js   274.76 kB │ gzip: 84.34 kB
+
+✓ built in 105ms
